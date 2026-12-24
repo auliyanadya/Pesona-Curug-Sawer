@@ -931,4 +931,19 @@ document.querySelectorAll('nav').forEach(nav => {
   })));
 });
 </script>
+<script>
+// GANTI NAMA_AKUN dengan username asli KKN 69
+const LINK_IG = "https://www.instagram.com/kkn_69mandalahurip";
+const LINK_AKUN_TT = "https://www.tiktok.com/@kkn.69.mandalahurip?is_from_webapp=1&sender_device=pc";
+
+const gaya = "px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg";
+
+document.querySelectorAll('#tim, #m-tim').forEach(bagian => {
+  bagian.insertAdjacentHTML('beforeend', `
+    <div class="col-span-2 flex flex-wrap justify-center gap-gutter-md">
+      <a href="${LINK_IG}" target="_blank" rel="noopener" class="${gaya}">Instagram KKN 69</a>
+      <a href="${LINK_AKUN_TT}" target="_blank" rel="noopener" class="${gaya}">TikTok KKN 69</a>
+    </div>`);
+});
+</script>
 </body></html>
