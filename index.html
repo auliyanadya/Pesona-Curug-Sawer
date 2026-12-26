@@ -473,10 +473,16 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 16px)}
           <p class="font-body text-body-md text-light-on-surface-variant">Dokumentasi video singkat tim KKN Kelompok 69.</p>
         </div>
 
-        <div id="m-v" class="min-h-44 rounded-md border-2 border-dashed border-brand-gold bg-light-surface-container-low p-gutter-lg flex flex-col items-center justify-center text-center gap-gutter-xs">
-          <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">movie</span>
-          <p class="font-title text-title-md text-light-on-surface">Video TikTok segera hadir</p>
-          <p class="font-body text-body-md text-light-on-surface-variant">Saat ini masih dalam tahap penyuntingan.</p>
+        <div id="m-v" class="w-full overflow-hidden rounded-md bg-black">
+          <iframe
+            src="https://www.tiktok.com/player/v1/7723210655536368904?controls=1&description=1"
+            title="Video Curug Sawer - KKN Kelompok 69 Mandalahurip"
+            class="w-full aspect-[9/16] max-h-[680px] mx-auto"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
         </div>
       </section>
 
@@ -879,10 +885,16 @@ html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 16px)}
               <p class="font-body text-body-md text-light-on-surface-variant">Dokumentasi video singkat dari tim KKN Kelompok 69.</p>
             </div>
 
-            <div id="v" class="flex-1 min-h-56 rounded-md border-2 border-dashed border-brand-gold bg-light-surface-container-low p-gutter-lg flex flex-col items-center justify-center text-center gap-gutter-sm">
-              <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">movie</span>
-              <p class="font-title text-title-md text-light-on-surface">Video TikTok segera hadir</p>
-              <p class="font-body text-body-md text-light-on-surface-variant">Saat ini masih dalam tahap penyuntingan lapangan.</p>
+            <div id="v" class="w-full overflow-hidden rounded-md bg-black">
+              <iframe
+                src="https://www.tiktok.com/player/v1/7723210655536368904?controls=1&description=1"
+                title="Video Curug Sawer - KKN Kelompok 69 Mandalahurip"
+                class="w-full aspect-[9/16] max-h-[680px] mx-auto"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
             </div>
           </section>
 
@@ -910,11 +922,6 @@ document.querySelectorAll('#tim, #m-tim').forEach(bagian => {
       <a href="${LINK_IG}" target="_blank" rel="noopener" class="${gaya}">Instagram KKN 69</a>
       <a href="${LINK_AKUN_TT}" target="_blank" rel="noopener" class="${gaya}">TikTok KKN 69</a>
     </div>`);
-});
-const LINK_TIKTOK = "";
-if (LINK_TIKTOK) document.querySelectorAll('#v,#m-v').forEach(el => {
-  el.innerHTML = '<a target="https://www.tiktok.com/@kkn.69.mandalahurip/video/7723210655536368904?is_from_webapp=1&sender_device=pc&web_id=7681910593804977680" rel="noopener" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary">Tonton di TikTok</a>';
-  el.firstChild.href = LINK_TIKTOK;
 });
 document.querySelectorAll('[role="tablist"]').forEach(list => {
   const tabs = [...list.querySelectorAll('[role="tab"]')];
